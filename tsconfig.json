@@ -9,6 +9,8 @@
     }
   },
   "include": [
+    "App.tsx", 
+    "app/**/*",
     "**/*.ts",
     "**/*.tsx",
     ".expo/types/**/*.ts",
